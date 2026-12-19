@@ -1,0 +1,1 @@
+<img src="terminal.svg" alt="currently: data analytics @ buildertrend. building: animemory.moe, xboxrecordthat.com + more. learning: rust, ai prompting, machine learning. stack: sql, python, rust, dbt, git" />
